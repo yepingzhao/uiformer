@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# PyTorch
+*.pt
+*.pth
+*.ckpt
+
+# Training logs
+logs/
+
+# SwanLab
+swanlog/
+
+# Data (track data/README.md, ignore everything else)
+data/*
+!data/README.md
+
+# Experiment outputs (keep README)
+experiments/*
+!experiments/README.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+venv/
+.venv/
+
+# Latex
+*.tex
